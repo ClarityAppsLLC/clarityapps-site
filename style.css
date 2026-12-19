@@ -159,6 +159,7 @@ th { background: var(--paper-sunk); color: var(--ink); font-weight: bold; }
 .store .lines { text-align: left; line-height: 1.15; font-family: var(--sans); }
 .store .top { display: block; font-size: 10px; letter-spacing: 0.6px; text-transform: uppercase; opacity: 0.75; }
 .store .bottom { display: block; font-size: 18px; font-weight: 600; }
+.hint { font-size: 14px; color: var(--ink-muted); max-width: 32ch; margin: 22px 0 0; }
 
 footer {
   margin-top: 56px;
